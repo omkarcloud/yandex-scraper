@@ -1,1 +1,0 @@
-from .yandex_scraper import Yandex

@@ -1,4 +1,3 @@
-
 # Security Policy for the Yandex Scraper Project
 
 ## Disclaimer
